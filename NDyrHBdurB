@@ -1,0 +1,36 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+selected_color = random.choice(colors)
+print('The selected color is:', selected_color)
+
+numbers = []
+for i in range(10):
+    numbers.append(random.randint(1, 100))
+print('Random numbers:', numbers)
+
+message = 'Hello, world!'
+shuffled_message = ''.join(random.sample(message, len(message)))
+print('Shuffled message:', shuffled_message)
+
+names = ['Alice', 'Bob', 'Charlie', 'David']
+random.shuffle(names)
+print('Shuffled names:', names)
+
+grades = {'Alice': random.randint(1, 100), 'Bob': random.randint(1, 100), 'Charlie': random.randint(1, 100)}
+best_student = max(grades, key=grades.get)
+print('Best student:', best_student)
+
+random_number = random.random()
+print('Random number between 0 and 1:', random_number)
+
+lottery_numbers = random.sample(range(1, 50), 6)
+lottery_numbers.sort()
+print('Lucky lottery numbers:', lottery_numbers)
+
+matrix = [[random.randint(1, 10) for _ in range(3)] for _ in range(3)]
+print('Random matrix:')
+for row in matrix:
+    print(row)
+```
